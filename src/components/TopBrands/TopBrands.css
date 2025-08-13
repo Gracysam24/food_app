@@ -1,0 +1,175 @@
+.top-brands {
+  padding: 32px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.brands-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #212529;
+  margin-bottom: 24px;
+}
+
+.slider-container {
+  position: relative;
+  padding: 0 32px;
+}
+
+.brand-card {
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.brand-image-container {
+  position: relative;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 16px;
+  border: 1px solid #f8f9fa;
+  transition: transform 0.2s ease;
+}
+
+.brand-card:hover .brand-image-container {
+  transform: scale(0.95);
+}
+
+.brand-image-container::before {
+  content: "";
+  display: block;
+  padding-top: 100%;
+  
+}
+
+.brand-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-info {
+  text-align: center;
+}
+
+.brand-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #212529;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-time {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider-arrow:hover {
+  background: #f8f9fa;
+}
+
+.slider-arrow.prev {
+  left: 0;
+}
+
+.slider-arrow.next {
+  right: 0;
+}
+
+.slider-arrow svg {
+  width: 24px;
+  height: 24px;
+  color: #495057;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .brands-title {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brands-title {
+    font-size: 20px;
+  }
+  
+  .brand-name {
+    font-size: 14px;
+  }
+  
+  .brand-time {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .slider-container {
+    padding: 0 24px;
+  }
+  
+  .slider-arrow {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .slider-arrow svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Add space between cards */
+.brand-card {
+  padding: 10px; /* Adjust spacing between cards */
+  margin: 10px; /* Adds margin to create space */
+  box-sizing: border-box;
+}
+
+/* Reduce the size of each card */
+.brand-card .brand-image-container {
+  width: 80%; /* Reduce size of the image */
+  margin: 0 auto; /* Center the image */
+}
+
+.brand-image {
+  max-width: 100%; /* Ensure the image scales well */
+  height: auto; /* Maintain aspect ratio */
+}
+
+/* Reduce text size for smaller cards */
+.brand-info .brand-name {
+  font-size: 1rem; /* Adjust text size */
+  text-align: center; /* Center the text */
+}
+
+.brand-info .brand-time {
+  font-size: 0.9rem; /* Adjust smaller text */
+  text-align: center; /* Center the text */
+}
